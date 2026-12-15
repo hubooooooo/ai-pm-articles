@@ -47,6 +47,6 @@ summary: 评估方法、生产监控、知识工程与 Harness。LLM 评审首�
 
 长图版
 
-![LangChain 2027 Agent 研究报告解读下篇长图](/ai-pm-articles/assets/images/langchain-2027-agent-report-part-2.png)
+![LangChain 2027 Agent 研究报告解读下篇长图](../assets/images/langchain-2027-agent-report-part-2.png)
 
 *原著 LangChain《State of Agent Engineering 2027》· 非官方解读笔记 · 基于原报告 P11–P21*
