@@ -51,6 +51,6 @@ summary: 治理、评估入门与业务知识。安全和权限成了 Agent 进�
 
 长图版
 
-![LangChain 2027 Agent 研究报告解读上篇长图](/ai-pm-articles/assets/images/langchain-2027-agent-report-part-1.png)
+![LangChain 2027 Agent 研究报告解读上篇长图](../assets/images/langchain-2027-agent-report-part-1.png)
 
 *原著 LangChain《State of Agent Engineering 2027》· 非官方解读笔记 · 基于原报告 P1–P10*
